@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="">
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+  <meta name="generator" content="Hugo 0.84.0">
+  <title>Mich's Cake - Repostería Creativa</title>
+
+  <!-- Bootstrap core CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+  <!-- Favicon personalizado -->
+  <link rel="icon" href="images/michs.png" type="image/png">
+
+  <style>
+    .bd-placeholder-img {
+      font-size: 1.125rem;
+      text-anchor: middle;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none;
+    }
+
+    @media (min-width: 768px) {
+      .bd-placeholder-img-lg {
+        font-size: 3.5rem;
+      }
+    }
+  </style>
+
+  <!-- Custom styles for this template -->
+  <link href="carousel.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header con 3 filas -->
+  <header>
+    <!-- Fila 1: Banner de descuentos (50px) -->
+    <div class="discount-banner text-center py-2">
+      <div class="container">
+        <p class="mb-0"><strong>¡Descuento del 20% en tu primer pedido!</strong> | Envío gratis en compras mayores a
+          $300 | <a href="#" class="text-white">Ver promociones</a></p>
+      </div>
+    </div>
+
+    <!-- Fila 2: Logo (mínimo 150px) -->
+    <div class="logo-section py-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center text-md-start">
+            <div class="contact-info">
+              <p class="mb-1"><i class="bi bi-telephone"></i> (55) 1234-5678</p>
+              <p class="mb-0"><i class="bi bi-clock"></i> Lunes a Sábado: 8am - 8pm</p>
+            </div>
+          </div>
+          <div class="col-md-4 text-center">
+            <a href="#" class="d-inline-block">
+              <img src="images/michs.png" alt="Mich's Cake - Repostería Creativa" class="logo-img"
+                style="max-height: 150px;">
+            </a>
+          </div>
+          <div class="col-md-4 text-center text-md-end">
+            <div class="social-icons">
+              <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+              <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+              <a href="#" class="me-3"><i class="bi bi-whatsapp"></i></a>
+              <a href="#"><i class="bi bi-envelope"></i></a>
+            </div>
+            <div class="mt-2">
+              <a href="#" class="btn btn-outline-primary btn-sm">Pedir en línea</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fila 3: Menú de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-menu">
+      <div class="container">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+          aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMenu">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Pays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Brownies</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Muffins</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Galletas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Saludable</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Galletotas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Cumpleaños</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Navidad</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Sucursales</a>
+            </li>
+          </ul>
+          <div class="d-flex align-items-center">
+            <a href="#" class="nav-link me-3"><i class="bi bi-person-circle"></i> Cuenta</a>
+            <a href="#" class="btn btn-primary"><i class="bi bi-cart3"></i> Carrito <span
+                class="badge bg-light text-dark">0</span></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="images/cards/brownies.jpeg" class="d-block w-100" alt="Brownies Artesanales de Mich's Cake"
+            style="object-fit: cover; height: 32rem;">
+
+          <div class="container">
+            <div class="carousel-caption text-start">
+              <h1>Brownies Artesanales</h1>
+              <p>Brownies artesanales, suaves por dentro y con una capa crujiente irresistible. El equilibrio perfecto
+                entre chocolate intenso y textura casera.</p>
+              <p>
+                <a class="btn btn-lg btn-primary me-2" href="#">suscríbete</a>
+                <a class="btn btn-lg btn-outline-light" href="#">Pide en línea</a>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/slider2.jpeg" class="d-block w-100" alt="Brownies y postres especiales"
+            style="object-fit: cover; height: 32rem;">
+
+          <div class="container">
+            <div class="carousel-caption">
+              <h1>Brownies y Postres Especiales</h1>
+              <p>Nuestros brownies son famosos por su textura perfecta. Ideal para cualquier ocasión especial.</p>
+              <p><a class="btn btn-lg btn-primary" href="#">Ordenar ahora</a></p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="images/slider1.jpeg" class="d-block w-100" alt="Celebra con nosotros"
+            style="object-fit: cover; height: 32rem;">
+
+          <div class="container">
+            <div class="carousel-caption text-end">
+              <h1>Celebra con Nosotros</h1>
+              <p>Desde cumpleaños hasta bodas, hacemos de tu evento un momento inolvidable con nuestros postres.</p>
+              <p><a class="btn btn-lg btn-primary" href="#">Reservar evento</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <!-- Marketing messaging and featurettes
+  ================================================== -->
+    <!-- Wrap the rest of the page in another container to center all the content. -->
+
+    <div class="container marketing">
+
+      <!-- Three columns of text below the carousel -->
+      <div class="row">
+        <div class="col-lg-4 fade-in-section">
+          <img src="images/brownies.jpeg" class="bd-placeholder-img rounded-circle" width="140" height="140"
+            alt="Brownies" style="object-fit: cover;">
+
+          <h2>Brownies</h2>
+          <p>Elaborados con cacao de alta calidad y nueces seleccionadas, nuestros brownies ofrecen una experiencia
+            auténtica y deliciosa.</p>
+          <p><a class="btn btn-secondary" href="#">Ver detalles &raquo;</a></p>
+        </div><!-- /.col-lg-4 -->
+        <div class="col-lg-4 fade-in-section">
+          <img src="images/muffins.jpeg" class="bd-placeholder-img rounded-circle" width="140" height="140"
+            alt="Muffings" style="object-fit: cover;">
+
+          <h2>Muffins</h2>
+          <p>Esponjosos, suaves y llenos de sabor. Nuestros muffins recién horneados son el acompañamiento perfecto para
+            tu café de la mañana.</p>
+          <p><a class="btn btn-secondary" href="#">Ver detalles &raquo;</a></p>
+        </div><!-- /.col-lg-4 -->
+        <div class="col-lg-4 fade-in-section">
+          <img src="images/pasteles.jpeg" class="bd-placeholder-img rounded-circle" width="140" height="140"
+            alt="Pasteles" style="object-fit: cover;">
+
+          <h2>Pasteles</h2>
+          <p>Pasteles artesanales elaborados con ingredientes frescos, sabores irresistibles y un acabado perfecto para
+            celebrar cada momento especial.</p>
+          <p><a class="btn btn-secondary" href="#">Ver detalles &raquo;</a></p>
+        </div><!-- /.col-lg-4 -->
+      </div><!-- /.row -->
+
+      <!-- START THE FEATURETTES -->
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette fade-in-section">
+        <div class="col-md-7">
+          <h2 class="featurette-heading mb-0">Pastel Fiesta de Vainilla.</h2>
+          <h2 class="featurette-heading font-poppins text-muted mt-0">Un clásico irresistible para celebrar en grande.
+          </h2>
+          <p class="lead">Esponjoso pastel de vainilla relleno con suave y cremoso dulce de leche, cubierto con betún de
+            mantequilla y un delicado toque de merengue. Decorado con sprinkles de confetti que llenan cada celebración
+            de color, alegría y sabor. Perfecto para cumpleaños y momentos que merecen algo especial.</p>
+        </div>
+        <div class="col-md-5">
+          <img src="images/pastel_1.jpeg"
+            class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500"
+            alt="Pastel Fiesta de Vainilla" style="object-fit: cover; border-radius: 8px;">
+
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette fade-in-section">
+        <div class="col-md-7 order-md-2">
+          <h2 class="featurette-heading mb-0">Suscríbete.</h2>
+          <h2 class="featurette-heading font-poppins text-muted mt-0">y recibe 10% de descuento en tu primer pastel.
+          </h2>
+          <p class="lead">Además, entérate de lanzamientos, promociones y sorpresas dulces exclusivas.</p>
+        </div>
+        <div class="col-md-5 order-md-1">
+          <img src="images/image_b2.png"
+            class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500"
+            alt="Suscríbete y recibe descuento" style="object-fit: cover; border-radius: 8px;">
+
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <div class="row featurette fade-in-section">
+        <div class="col-md-7">
+          <h2 class="featurette-heading mb-0">Mesas de Postres.</h2>
+          <h2 class="featurette-heading font-poppins text-muted mt-0">El toque dulce que tu evento necesita.</h2>
+          <p class="lead">Diseñamos mesas de postres personalizadas que no solo son deliciosas, sino un festín visual.
+            Desde mini tartas hasta brownies gourmet, creamos una experiencia inolvidable para tus invitados utilizando
+            solo ingredientes de la más alta calidad.</p>
+        </div>
+        <div class="col-md-5">
+          <img src="images/cards/6.jpg"
+            class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500"
+            alt="Mesa de Postres con Tarta de Frutas" style="object-fit: cover; border-radius: 8px;">
+
+        </div>
+      </div>
+
+      <hr class="featurette-divider">
+
+      <!-- /END THE FEATURETTES -->
+
+      <!-- PRODUCT CARDS SECTION - 3x3 Grid -->
+      <div class="row mt-5 mb-5">
+        <div class="col-12 text-center mb-4">
+          <h2 class="display-6">Nuestros Productos Destacados</h2>
+          <p class="lead text-muted">Descubre nuestra selección de postres artesanales</p>
+        </div>
+
+        <!-- Fila 1 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cards/brownies.jpeg" class="card-img-top" alt="Brownies Artesanales"
+              style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Brownies Artesanales</h5>
+              <p class="card-text">Brownies con nueces y chocolate belga, textura perfecta entre crujiente y suave.</p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="h4 text-brand">$180</span>
+                  <a href="#" class="btn btn-primary"><i class="bi bi-cart-plus"></i> Agregar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cards/muffins.jpeg" class="card-img-top" alt="Muffins Especiales"
+              style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Muffins Especiales</h5>
+              <p class="card-text">Muffins esponjosos con chips de chocolate y un toque de vainilla natural.</p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="h4 text-brand">$120</span>
+                  <a href="#" class="btn btn-primary"><i class="bi bi-cart-plus"></i> Agregar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cards/pasteles.jpeg" class="card-img-top" alt="Pastel Clásico"
+              style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Pastel Clásico</h5>
+              <p class="card-text">Pastel de vainilla con relleno de dulce de leche y cubierta de merengue italiano.</p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="h4 text-brand">$350</span>
+                  <a href="#" class="btn btn-primary"><i class="bi bi-cart-plus"></i> Agregar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cards/pastel_1.jpeg" class="card-img-top" alt="Pastel Fiesta"
+              style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Pastel Fiesta</h5>
+              <p class="card-text">Pastel decorado con sprinkles de colores, ideal para celebraciones y cumpleaños.</p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="h4 text-brand">$420</span>
+                  <a href="#" class="btn btn-primary"><i class="bi bi-cart-plus"></i> Agregar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cards/3.jpeg" class="card-img-top" alt="Galletas Decoradas"
+              style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Galletas Decoradas</h5>
+              <p class="card-text">Galletas de mantequilla con diseños personalizados y glaseado real.</p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="h4 text-brand">$95</span>
+                  <a href="#" class="btn btn-primary"><i class="bi bi-cart-plus"></i> Agregar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cards/4.jpeg" class="card-img-top" alt="Cupcakes Premium"
+              style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Cupcakes Premium</h5>
+              <p class="card-text">Cupcakes con buttercream de frutos rojos y decoración comestible.</p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="h4 text-brand">$85</span>
+                  <a href="#" class="btn btn-primary"><i class="bi bi-cart-plus"></i> Agregar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fila 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cards/5.jpeg" class="card-img-top" alt="Postre Chocolate"
+              style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Postre Chocolate</h5>
+              <p class="card-text">Postre individual de chocolate belga con capas de ganache y bizcocho.</p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="h4 text-brand">$140</span>
+                  <a href="#" class="btn btn-primary"><i class="bi bi-cart-plus"></i> Agregar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cards/6.jpg" class="card-img-top" alt="Tarta de Frutas"
+              style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Tarta de Frutas</h5>
+              <p class="card-text">Tarta con base de galleta, crema pastelera y frutas frescas de temporada.</p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="h4 text-brand">$280</span>
+                  <a href="#" class="btn btn-primary"><i class="bi bi-cart-plus"></i> Agregar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 shadow-sm">
+            <img src="images/cards/brownies.jpeg" class="card-img-top" alt="Brownies con Nuez Extra"
+              style="height: 200px; object-fit: cover;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Brownies con Nuez Extra</h5>
+              <p class="card-text">Brownies premium con extra de nueces pecanas y chocolate 70% cacao.</p>
+              <div class="mt-auto">
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="h4 text-brand">$210</span>
+                  <a href="#" class="btn btn-primary"><i class="bi bi-cart-plus"></i> Agregar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- END PRODUCT CARDS SECTION -->
+
+    </div><!-- /.container -->
+
+    <!-- FOOTER -->
+    <!-- FOOTER -->
+    <footer class="footer-custom">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <h5 class="text-uppercase mb-3">Mich's Cake</h5>
+            <p>Repostería creativa y artesanal hecha con amor para endulzar tus momentos más especiales. Ingredientes de
+              primera calidad en cada bocado.</p>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <h5 class="text-uppercase mb-3">Enlaces Rápidos</h5>
+            <div class="d-flex flex-column">
+              <a href="#" class="mb-2"><i class="bi bi-chevron-right me-2"></i>Inicio</a>
+              <a href="#" class="mb-2"><i class="bi bi-chevron-right me-2"></i>Productos</a>
+              <a href="#" class="mb-2"><i class="bi bi-chevron-right me-2"></i>Promociones</a>
+              <a href="#" class="mb-2"><i class="bi bi-chevron-right me-2"></i>Contacto</a>
+            </div>
+          </div>
+          <div class="col-lg-4 mb-4">
+            <h5 class="text-uppercase mb-3">Contacto</h5>
+            <p class="mb-2"><i class="bi bi-geo-alt me-2"></i>Av. Principal 123, Ciudad de México</p>
+            <p class="mb-2"><i class="bi bi-envelope me-2"></i>hola@michscake.com</p>
+            <p class="mb-2"><i class="bi bi-telephone me-2"></i>(55) 1234-5678</p>
+            <div class="mt-3">
+              <a href="#" class="me-3"><i class="bi bi-facebook fs-5"></i></a>
+              <a href="#" class="me-3"><i class="bi bi-instagram fs-5"></i></a>
+              <a href="#" class="me-3"><i class="bi bi-twitter fs-5"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr class="my-4">
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <p class="mb-0">&copy; 2025 Mich's Cake. Todos los derechos reservados.</p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <a href="#" class="text-decoration-underline me-3">Aviso de Privacidad</a>
+            <a href="#" class="text-decoration-underline">Términos y Condiciones</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- jQuery and Custom Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="js/animations.js"></script>
+
+  <!-- Bootstrap JavaScript Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>
